@@ -1,0 +1,71 @@
+media:
+  input: uploads
+  output: /uploads
+
+content:
+  - name: site_data
+    label: MOMI Site Content
+    type: file
+    path: data/site-data.json
+    fields:
+      - name: business
+        label: Business & Contact Details
+        type: object
+        fields:
+          - { name: name, label: Company Name, type: string, required: true }
+          - { name: phone, label: Display Phone, type: string }
+          - { name: whatsapp, label: WhatsApp Number (digits only), type: string }
+          - { name: email, label: Contact Email, type: string }
+          - { name: address, label: Address, type: string }
+          - { name: web3formsKey, label: Web3Forms Access Key, type: string }
+
+      - name: hero
+        label: Hero Section
+        type: object
+        fields:
+          - { name: headline, label: Main Headline, type: string }
+          - { name: subheadline, label: Subheadline, type: text }
+          - { name: image, label: Hero Photo, type: image }
+
+      - name: featuredBeforeAfter
+        label: Featured Before / After Slider
+        type: object
+        fields:
+          - { name: title, label: Project Title, type: string }
+          - { name: location, label: Location, type: string }
+          - { name: beforeImage, label: Before Photo, type: image }
+          - { name: afterImage, label: After Photo, type: image }
+
+      - name: projects
+        label: Gallery Projects
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{title} — {location}"
+        fields:
+          - { name: title, label: Project Title, type: string, required: true }
+          - name: category
+            label: Category
+            type: select
+            options:
+              values: [Extensions, Renovations, Kitchens, New Builds]
+          - { name: location, label: Location, type: string }
+          - { name: year, label: Year, type: string }
+          - { name: duration, label: Duration, type: string }
+          - { name: summary, label: Description, type: text }
+          - { name: image, label: Main / After Photo, type: image, required: true }
+          - { name: beforeImage, label: Before Photo (optional slider), type: image }
+
+      - name: reviews
+        label: Client Reviews
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{author} ({location})"
+        fields:
+          - { name: author, label: Client Name, type: string }
+          - { name: location, label: Area, type: string }
+          - { name: rating, label: Stars (1–5), type: number }
+          - { name: quote, label: Review Text, type: text }

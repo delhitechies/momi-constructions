@@ -1,1 +1,51 @@
-
+{
+  "business": {
+    "name": "MOMI Constructions",
+    "phone": "+44 7588 621701",
+    "whatsapp": "447588621701",
+    "email": "info@momiconstructions.co.uk",
+    "address": "18 Chestnut Court, Chestnut Ave, Sudbury, Middlesex",
+    "web3formsKey": "YOUR_WEB3FORMS_ACCESS_KEY"
+  },
+  "hero": {
+    "headline": "Crafted Extensions & Architectural Renovations",
+    "subheadline": "Bespoke residential building, structural extensions, and kitchen remodelling across Middlesex & West London.",
+    "image": "/uploads/hero-project.jpg"
+  },
+  "featuredBeforeAfter": {
+    "title": "Sudbury Victorian Rear Extension",
+    "location": "Sudbury, Middlesex",
+    "beforeImage": "/uploads/sudbury-before.jpg",
+    "afterImage": "/uploads/sudbury-after.jpg"
+  },
+  "projects": [
+    {
+      "title": "Double-Storey Side & Rear Extension",
+      "category": "Extensions",
+      "location": "Harrow on the Hill",
+      "year": "2026",
+      "duration": "16 Weeks",
+      "summary": "Full structural steelwork, open-plan kitchen-diner, and Crittall-style glazing.",
+      "image": "/uploads/harrow-after.jpg",
+      "beforeImage": "/uploads/harrow-before.jpg"
+    },
+    {
+      "title": "Bespoke Shaker Kitchen & Utility",
+      "category": "Kitchens",
+      "location": "Ealing, W5",
+      "year": "2025",
+      "duration": "6 Weeks",
+      "summary": "Load-bearing wall removal, underfloor heating, and custom joinery.",
+      "image": "/uploads/ealing-kitchen.jpg",
+      "beforeImage": ""
+    }
+  ],
+  "reviews": [
+    {
+      "author": "David & Sarah K.",
+      "location": "Wembley",
+      "rating": 5,
+      "quote": "Delivered our rear extension on schedule and kept the site spotless throughout."
+    }
+  ]
+}

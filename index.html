@@ -1,0 +1,1664 @@
+<!DOCTYPE html>
+<html lang="en-GB" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOMI Constructions | House Renovations, Extensions &amp; Bespoke Building — Sudbury &amp; West London</title>
+    <meta name="description" content="MOMI Constructions — Master builders in Sudbury, Middlesex &amp; West London specialising in house renovations, rear &amp; side extensions, bespoke kitchen remodelling, and new home building. Call +44 7588 621701.">
+    <link rel="canonical" href="https://momiconstructions.co.uk/">
+
+    <!-- Open Graph / Social Meta -->
+    <meta property="og:title" content="MOMI Constructions | Master Builders in Sudbury &amp; West London">
+    <meta property="og:description" content="House renovations, rear &amp; side extensions, bespoke kitchens, and new builds across Middlesex &amp; West London.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://momiconstructions.co.uk/">
+
+    <!-- Local SEO Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "GeneralContractor",
+      "name": "MOMI Constructions",
+      "url": "https://momiconstructions.co.uk/",
+      "telephone": "+447588621701",
+      "priceRange": "£££",
+      "description": "Master builders specialising in house renovations, rear and side extensions, bespoke kitchen remodelling, loft conversions, and new home building across Middlesex and West London.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "18 Chestnut Court, Chestnut Ave",
+        "addressLocality": "Sudbury",
+        "addressRegion": "Middlesex",
+        "addressCountry": "GB"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 51.5569,
+        "longitude": -0.3166
+      },
+      "areaServed": [
+        "Sudbury", "Wembley", "Harrow", "Ealing", "Pinner", "Ruislip", "Chiswick", "Uxbridge", "Middlesex", "West London"
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "64"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+          "opens": "08:00",
+          "closes": "18:00"
+        }
+      ]
+    }
+    </script>
+
+    <!-- Google Fonts: Cormorant Garamond, Plus Jakarta Sans, Space Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        limestone: '#F5EFE6',
+                        stonewarm: '#EAE0D0',
+                        oxblood: {
+                            DEFAULT: '#5C1A24',
+                            deep: '#3F1018',
+                            light: '#7A2532'
+                        },
+                        brass: {
+                            DEFAULT: '#B8863B',
+                            bright: '#C9974A'
+                        },
+                        ink: '#231E1F',
+                        mortar: '#6B5E58'
+                    },
+                    fontFamily: {
+                        display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                        mono: ['"Space Mono"', 'monospace']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        :root {
+            --bg-cream: #F5EFE6;
+            --bg-stone: #EAE0D0;
+            --oxblood: #5C1A24;
+            --oxblood-deep: #3F1018;
+            --brass: #B8863B;
+            --brass-bright: #C9974A;
+            --ink: #231E1F;
+            --mortar: #6B5E58;
+        }
+
+        body {
+            background-color: var(--bg-cream);
+            color: var(--ink);
+            font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* Subtle Architectural Drafting Grid + Fine Paper Grain */
+        .drafting-grid {
+            background-image:
+                linear-gradient(to right, rgba(92, 26, 36, 0.05) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(92, 26, 36, 0.05) 1px, transparent 1px);
+            background-size: 48px 48px;
+        }
+        .drafting-grid-dark {
+            background-image:
+                linear-gradient(to right, rgba(201, 151, 74, 0.09) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(201, 151, 74, 0.09) 1px, transparent 1px);
+            background-size: 48px 48px;
+        }
+
+        /* Brass Scroll Ruler Ticks */
+        .ruler-ticks {
+            background-image: repeating-linear-gradient(
+                to right,
+                rgba(63, 16, 24, 0.45) 0px,
+                rgba(63, 16, 24, 0.45) 1px,
+                transparent 1px,
+                transparent 10px
+            );
+        }
+
+        /* Arched Editorial Frame & 3D Tilt */
+        .arch-frame {
+            border-radius: 9999px 9999px 14px 14px;
+        }
+        .tilt-card {
+            transform-style: preserve-3d;
+            transition: transform 0.16s ease-out;
+        }
+
+        /* Rotating Studio Seal */
+        @keyframes spinSlow {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        .spin-slow {
+            animation: spinSlow 26s linear infinite;
+        }
+
+        /* Before / After Comparison Slider */
+        .ba-wrap {
+            position: relative;
+            overflow: hidden;
+            user-select: none;
+            -webkit-user-select: none;
+            touch-action: pan-y;
+        }
+        .ba-before-layer {
+            position: absolute;
+            inset: 0;
+            width: 50%;
+            overflow: hidden;
+            border-right: 3px solid var(--brass-bright);
+            z-index: 10;
+        }
+        .ba-handle {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 20;
+            pointer-events: none;
+        }
+        .ba-range {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            cursor: ew-resize;
+            z-index: 30;
+            margin: 0;
+        }
+
+        /* Tactile Pinboard Cards */
+        .pin-card {
+            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.25s ease;
+        }
+        .pin-card:nth-child(odd) { transform: rotate(-0.9deg); }
+        .pin-card:nth-child(even) { transform: rotate(0.8deg); }
+        .pin-card:hover {
+            transform: rotate(0deg) translateY(-6px) scale(1.01) !important;
+            z-index: 10;
+            box-shadow: 0 22px 42px -16px rgba(63, 16, 24, 0.24);
+        }
+
+        /* Custom Brass Range Slider */
+        input[type="range"].brass-slider {
+            -webkit-appearance: none;
+            appearance: none;
+            height: 6px;
+            border-radius: 999px;
+            background: rgba(92, 26, 36, 0.16);
+            outline: none;
+        }
+        input[type="range"].brass-slider::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            background: var(--brass-bright);
+            border: 3px solid var(--oxblood-deep);
+            cursor: pointer;
+            box-shadow: 0 2px 8px rgba(63, 16, 24, 0.3);
+        }
+        input[type="range"].brass-slider::-moz-range-thumb {
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            background: var(--brass-bright);
+            border: 3px solid var(--oxblood-deep);
+            cursor: pointer;
+        }
+
+        /* Interactive Map Pin Pulse */
+        @keyframes pinPulse {
+            0%, 100% { transform: scale(1); opacity: 0.7; }
+            50% { transform: scale(1.9); opacity: 0; }
+        }
+        .map-pin-pulse {
+            transform-box: fill-box;
+            transform-origin: center;
+            animation: pinPulse 2.4s ease-out infinite;
+        }
+
+        /* Scroll Reveal */
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.65s ease-out, transform 0.65s ease-out;
+        }
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-limestone text-ink antialiased selection:bg-oxblood selection:text-limestone">
+
+    <!-- ==================== PERSISTENT ARCHITECTURAL BRASS SCROLL RULER ==================== -->
+    <div class="fixed top-0 inset-x-0 z-50 h-7 bg-oxblood-deep border-b border-brass/50 flex items-center px-3 select-none">
+        <div class="relative w-full h-full flex items-center overflow-hidden">
+            <div id="scroll-ruler-fill" class="absolute left-0 top-0 bottom-0 bg-brass-bright/90 ruler-ticks transition-[width] duration-75" style="width: 0%;"></div>
+            <div class="relative z-10 w-full flex items-center justify-between font-mono text-[10px] tracking-[0.16em] uppercase text-limestone">
+                <span class="bg-oxblood-deep/85 px-2 py-0.5 rounded">SEC <strong id="ruler-sec" class="text-brass-bright">01</strong> // <span id="ruler-sec-name">HERO</span></span>
+                <span id="ruler-measure" class="bg-oxblood-deep/90 px-2.5 py-0.5 rounded text-brass-bright font-bold">0.00 m / 0 mm</span>
+                <span class="hidden sm:inline bg-oxblood-deep/85 px-2 py-0.5 rounded">SUDBURY, MIDDLESEX</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== STICKY NAVIGATION ==================== -->
+    <header class="sticky top-7 z-40 bg-limestone/92 backdrop-blur-md border-b border-oxblood/15">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Crest -->
+                <a href="#sec-01" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-full bg-oxblood text-limestone border-2 border-brass flex items-center justify-center shadow-sm group-hover:rotate-12 transition duration-300">
+                        <span class="font-display text-2xl font-bold leading-none">M</span>
+                    </div>
+                    <div class="leading-none">
+                        <span class="block font-display text-2xl font-bold tracking-tight text-oxblood-deep">MOMI</span>
+                        <span class="block font-mono text-[9px] uppercase tracking-[0.26em] text-brass font-bold mt-0.5">Constructions</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center gap-6 font-mono text-[11px] uppercase tracking-wider text-ink">
+                    <a href="#sec-02" class="hover:text-oxblood transition">02. Process</a>
+                    <a href="#sec-03" class="hover:text-oxblood transition">03. Calculator</a>
+                    <a href="#sec-04" class="hover:text-oxblood transition">04. Folio</a>
+                    <a href="#sec-05" class="hover:text-oxblood transition">05. Ledger</a>
+                    <a href="#sec-06" class="hover:text-oxblood transition">06. Coverage</a>
+                    <a href="#sec-07" class="hover:text-oxblood transition">07. Dispatch</a>
+                </nav>
+
+                <!-- Phone CTA -->
+                <div class="hidden md:flex items-center gap-3">
+                    <a href="tel:+447588621701" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-oxblood hover:bg-oxblood-deep text-limestone font-mono text-xs tracking-wider transition shadow-sm">
+                        <span aria-hidden="true">&#9742;</span> +44 7588 621701
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-xl border border-oxblood/20 text-oxblood-deep">
+                    <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/></svg>
+                    <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-stonewarm border-b border-oxblood/20 px-6 py-5 space-y-2.5 shadow-xl">
+            <a href="#sec-02" class="mob-link block py-2 font-mono text-xs uppercase tracking-wider text-oxblood-deep border-b border-oxblood/10">02. 5-Stage Build Process</a>
+            <a href="#sec-03" class="mob-link block py-2 font-mono text-xs uppercase tracking-wider text-oxblood-deep border-b border-oxblood/10">03. Ballpark Cost Calculator</a>
+            <a href="#sec-04" class="mob-link block py-2 font-mono text-xs uppercase tracking-wider text-oxblood-deep border-b border-oxblood/10">04. Before/After &amp; Folio</a>
+            <a href="#sec-05" class="mob-link block py-2 font-mono text-xs uppercase tracking-wider text-oxblood-deep border-b border-oxblood/10">05. Craftsmanship Ledger</a>
+            <a href="#sec-06" class="mob-link block py-2 font-mono text-xs uppercase tracking-wider text-oxblood-deep border-b border-oxblood/10">06. Reviews &amp; Coverage Map</a>
+            <a href="#sec-07" class="mob-link block py-2 font-mono text-xs uppercase tracking-wider text-oxblood-deep">07. Request a Quote</a>
+            <a href="tel:+447588621701" class="block text-center mt-3 py-3 rounded-full bg-oxblood text-limestone font-mono text-xs tracking-wider">CALL +44 7588 621701</a>
+        </div>
+    </header>
+
+    <!-- ==================== 01. ARCHED EDITORIAL HERO ==================== -->
+    <section id="sec-01" data-sec="01" data-sec-name="HERO" class="relative drafting-grid pt-14 pb-20 lg:pt-20 lg:pb-28 overflow-hidden border-b border-oxblood/15">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+
+                <!-- Left Editorial Copy -->
+                <div class="lg:col-span-7 space-y-7 reveal">
+                    <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-stonewarm border border-oxblood/20 font-mono text-[11px] uppercase tracking-[0.18em] text-oxblood-deep">
+                        <span class="w-2 h-2 rounded-full bg-brass animate-pulse"></span>
+                        <span id="hero-badge">Sudbury, Middlesex &amp; West London • Master Builders</span>
+                    </div>
+
+                    <h1 id="hero-headline" class="font-display text-5xl sm:text-7xl lg:text-[5.25rem] font-bold text-oxblood-deep leading-[0.96] tracking-tight">
+                        British Craftsmanship, <em class="italic font-medium text-brass">Built for Generations.</em>
+                    </h1>
+
+                    <p id="hero-subcopy" class="text-base sm:text-lg text-mortar max-w-xl leading-relaxed">
+                        From sunlit rear extensions and Victorian house renovations to bespoke kitchen remodelling and ground-up home building—delivered on fixed-stage contracts across Middlesex &amp; West London.
+                    </p>
+
+                    <!-- Primary CTAs -->
+                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-1">
+                        <a href="#sec-03" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-full bg-oxblood hover:bg-oxblood-deep text-limestone font-mono text-xs uppercase tracking-[0.16em] font-bold shadow-lg transition">
+                            Estimate Your Build
+                            <span aria-hidden="true">&darr;</span>
+                        </a>
+                        <a href="#sec-04" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-full bg-stonewarm/70 border-2 border-oxblood text-oxblood-deep hover:bg-oxblood hover:text-limestone font-mono text-xs uppercase tracking-[0.16em] font-bold transition">
+                            Explore Folio
+                        </a>
+                    </div>
+
+                    <!-- Quick Trust Metrics -->
+                    <div class="grid grid-cols-3 gap-4 pt-7 border-t border-oxblood/15 max-w-lg font-mono">
+                        <div>
+                            <span class="block text-xl sm:text-2xl font-bold text-oxblood-deep">4.9&#9733;</span>
+                            <span class="text-[10px] uppercase tracking-wider text-mortar">Verified Rating</span>
+                        </div>
+                        <div>
+                            <span class="block text-xl sm:text-2xl font-bold text-oxblood-deep">&pound;5M</span>
+                            <span class="text-[10px] uppercase tracking-wider text-mortar">Public Liability</span>
+                        </div>
+                        <div>
+                            <span class="block text-xl sm:text-2xl font-bold text-oxblood-deep">10 Yr</span>
+                            <span class="text-[10px] uppercase tracking-wider text-mortar">Structural Guarantee</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: 3D Tilt Arched Photo Frame + Rotating Studio Seal -->
+                <div class="lg:col-span-5 relative flex justify-center py-6 reveal">
+                    <div class="relative w-full max-w-md" id="hero-tilt-wrap" style="perspective: 1100px;">
+                        <!-- Tactile Drafting Tape Accent -->
+                        <div class="hidden sm:block absolute -top-3 left-1/2 -translate-x-1/2 w-24 h-7 bg-brass/35 border border-brass/50 -rotate-2 z-20 backdrop-blur-[1px]" aria-hidden="true"></div>
+
+                        <!-- 3D Tilt Arched Frame -->
+                        <div id="hero-tilt-card" class="tilt-card p-3 bg-stonewarm border-2 border-oxblood arch-frame shadow-2xl">
+                            <div class="arch-frame overflow-hidden aspect-[3/3.9] relative bg-oxblood-deep">
+                                <img id="hero-image"
+                                     src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85"
+                                     alt="MOMI Constructions bespoke house renovation in West London"
+                                     class="w-full h-full object-cover"
+                                     onerror="this.src='https://placehold.co/900x1170/3F1018/C9974A?text=MOMI+Constructions'">
+                                <div class="absolute bottom-0 inset-x-0 p-5 pt-16 bg-gradient-to-t from-oxblood-deep/90 via-oxblood-deep/35 to-transparent text-limestone">
+                                    <span class="font-mono text-[10px] uppercase tracking-[0.2em] text-brass-bright">PLATE 00 // FEATURED HANDOVER</span>
+                                    <p class="font-display text-2xl italic">Sudbury Heritage Residence</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Rotating Circular SVG Studio Seal -->
+                        <div class="absolute -bottom-7 -left-4 sm:-left-8 w-28 h-28 sm:w-32 sm:h-32 rounded-full bg-oxblood-deep border-2 border-brass-bright shadow-2xl flex items-center justify-center p-1.5 z-20">
+                            <svg class="w-full h-full spin-slow" viewBox="0 0 120 120" aria-label="MOMI Constructions Master Builders Seal">
+                                <defs>
+                                    <path id="momiSealPath" d="M 60, 60 m -43, 0 a 43,43 0 1,1 86,0 a 43,43 0 1,1 -86,0" />
+                                </defs>
+                                <text fill="#C9974A" font-size="7.4" font-family="Space Mono, monospace" letter-spacing="1.8" font-weight="700">
+                                    <textPath href="#momiSealPath" startOffset="0%">
+                                        MOMI CONSTRUCTIONS • SUDBURY &amp; WEST LONDON • MASTER BUILDERS •
+                                    </textPath>
+                                </text>
+                            </svg>
+                            <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+                                <span class="font-display text-2xl font-bold text-limestone">M</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 02. INTERACTIVE 5-STAGE BUILD PROCESS TIMELINE ==================== -->
+    <section id="sec-02" data-sec="02" data-sec-name="PROCESS" class="py-20 sm:py-24 bg-stonewarm/60 border-b border-oxblood/15">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal">
+                <div>
+                    <span class="font-mono text-xs uppercase tracking-[0.22em] text-brass font-bold">02 // Architectural Drafting Track</span>
+                    <h2 class="font-display text-4xl sm:text-5xl font-bold text-oxblood-deep mt-2">
+                        5-Stage Build <em class="italic font-medium text-brass">Process Timeline</em>
+                    </h2>
+                </div>
+                <p class="text-sm text-mortar max-w-md">
+                    Select any milestone along the drafting track to inspect our Site Log Card, deliverables, and client sign-off checkpoints.
+                </p>
+            </div>
+
+            <!-- Drafting Track with Animated Brass Needle -->
+            <div class="relative mb-10 reveal">
+                <div class="hidden md:block absolute top-6 left-0 right-0 h-1 bg-oxblood/15 rounded-full">
+                    <div id="timeline-progress" class="h-full bg-brass-bright rounded-full transition-all duration-500" style="width: 10%;"></div>
+                </div>
+                <div id="timeline-stages" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3 relative z-10">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+
+            <!-- Site Log Card -->
+            <div id="site-log-card" class="p-6 sm:p-10 rounded-2xl bg-limestone border-2 border-oxblood shadow-lg reveal">
+                <!-- Populated via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 03. BALLPARK COST CALCULATOR ==================== -->
+    <section id="sec-03" data-sec="03" data-sec-name="CALCULATOR" class="py-20 sm:py-24 drafting-grid border-b border-oxblood/15">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-2xl mb-12 reveal">
+                <span class="font-mono text-xs uppercase tracking-[0.22em] text-brass font-bold">03 // Drafting-Board Estimator</span>
+                <h2 class="font-display text-4xl sm:text-5xl font-bold text-oxblood-deep mt-2">
+                    Ballpark Cost &amp; <em class="italic font-medium text-brass">Timeline Calculator</em>
+                </h2>
+                <p class="text-mortar text-sm sm:text-base mt-3">
+                    Configure your build below for an instant Middlesex &amp; West London ballpark estimate in GBP (&pound;). Send your spec straight to our quote desk or WhatsApp.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch reveal">
+                <!-- Left Controls -->
+                <div class="lg:col-span-7 p-6 sm:p-8 rounded-2xl bg-limestone border-2 border-oxblood shadow-lg space-y-7">
+                    <!-- Project Type -->
+                    <div>
+                        <label class="block font-mono text-[11px] uppercase tracking-[0.2em] text-mortar mb-3">A. Project Type</label>
+                        <div id="calc-types" class="flex flex-wrap gap-2.5">
+                            <!-- Populated via JS -->
+                        </div>
+                    </div>
+
+                    <!-- Area Slider -->
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <label for="calc-area" class="font-mono text-[11px] uppercase tracking-[0.2em] text-mortar">B. Approximate Floor Area</label>
+                            <span id="calc-area-val" class="font-mono text-sm font-bold text-oxblood-deep bg-stonewarm px-3 py-1 rounded-full border border-oxblood/20">45 m&sup2;</span>
+                        </div>
+                        <input type="range" id="calc-area" min="15" max="160" step="5" value="45" class="w-full brass-slider">
+                        <div class="flex justify-between font-mono text-[10px] text-mortar mt-2">
+                            <span>15 m&sup2;</span>
+                            <span>85 m&sup2;</span>
+                            <span>160 m&sup2;</span>
+                        </div>
+                    </div>
+
+                    <!-- Finish Tier -->
+                    <div>
+                        <label class="block font-mono text-[11px] uppercase tracking-[0.2em] text-mortar mb-3">C. Finish Specification</label>
+                        <div id="calc-tiers" class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                            <!-- Populated via JS -->
+                        </div>
+                    </div>
+
+                    <!-- Optional Add-ons -->
+                    <div>
+                        <label class="block font-mono text-[11px] uppercase tracking-[0.2em] text-mortar mb-3">D. Structural &amp; Design Add-Ons</label>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                            <label class="flex items-start gap-2.5 p-3 rounded-xl bg-stonewarm/60 border border-oxblood/15 cursor-pointer hover:border-oxblood transition">
+                                <input type="checkbox" id="addon-steel" value="steel" class="calc-addon mt-1 accent-oxblood">
+                                <span class="text-xs leading-snug"><strong class="block text-oxblood-deep">RSJ Steel &amp; Bi-Folds</strong><span class="text-mortar">+&pound;8.5k</span></span>
+                            </label>
+                            <label class="flex items-start gap-2.5 p-3 rounded-xl bg-stonewarm/60 border border-oxblood/15 cursor-pointer hover:border-oxblood transition">
+                                <input type="checkbox" id="addon-ufh" value="ufh" class="calc-addon mt-1 accent-oxblood">
+                                <span class="text-xs leading-snug"><strong class="block text-oxblood-deep">Underfloor Heating</strong><span class="text-mortar">+&pound;4.5k</span></span>
+                            </label>
+                            <label class="flex items-start gap-2.5 p-3 rounded-xl bg-stonewarm/60 border border-oxblood/15 cursor-pointer hover:border-oxblood transition">
+                                <input type="checkbox" id="addon-drawings" value="drawings" class="calc-addon mt-1 accent-oxblood">
+                                <span class="text-xs leading-snug"><strong class="block text-oxblood-deep">Drawings &amp; Regs</strong><span class="text-mortar">+&pound;3.2k</span></span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Live Readout -->
+                <div class="lg:col-span-5 p-6 sm:p-8 rounded-2xl bg-oxblood-deep text-limestone border-2 border-brass shadow-2xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.2em] text-brass-bright border-b border-brass/30 pb-3 mb-6">
+                            <span>BALLPARK SPECIFICATION</span>
+                            <span>WEST LONDON RATES</span>
+                        </div>
+
+                        <p class="font-mono text-xs uppercase tracking-wider text-limestone/70">Estimated Investment Range</p>
+                        <div id="calc-price-range" class="font-display text-4xl sm:text-5xl font-bold text-brass-bright mt-1 mb-5">
+                            &pound;84,000 – &pound;102,000
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-4 p-4 rounded-xl bg-oxblood/70 border border-brass/25 mb-6 font-mono">
+                            <div>
+                                <span class="block text-[10px] uppercase text-limestone/70">Est. Duration</span>
+                                <span id="calc-weeks" class="text-lg font-bold text-limestone">11–14 Weeks</span>
+                            </div>
+                            <div>
+                                <span class="block text-[10px] uppercase text-limestone/70">Contract Type</span>
+                                <span class="text-sm font-bold text-brass-bright">Fixed-Stage</span>
+                            </div>
+                        </div>
+
+                        <p class="text-xs text-limestone/75 leading-relaxed">
+                            *Indicative guide excluding VAT &amp; party wall fees. Final fixed quotation issued following our free site survey in Sudbury, Wembley, Harrow, Ealing &amp; surrounding postcodes.
+                        </p>
+                    </div>
+
+                    <div class="mt-8 space-y-3">
+                        <button type="button" id="send-estimate-btn" class="w-full py-4 rounded-full bg-brass-bright hover:bg-brass text-oxblood-deep font-mono text-xs font-bold uppercase tracking-[0.16em] shadow-md transition">
+                            Send This Estimate to Quote Form &rarr;
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 04. FEATURED BEFORE/AFTER SLIDER + PINBOARD PROJECT FOLIO ==================== -->
+    <section id="sec-04" data-sec="04" data-sec-name="FOLIO" class="py-20 sm:py-24 bg-oxblood-deep text-limestone drafting-grid-dark border-b border-brass/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- Part A: Featured Before / After Comparison Slider -->
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8 reveal">
+                <div>
+                    <span class="font-mono text-xs uppercase tracking-[0.22em] text-brass-bright">04A // Featured Transformations</span>
+                    <h2 class="font-display text-4xl sm:text-5xl font-bold mt-2">
+                        Before &amp; After <em class="italic font-medium text-brass-bright">Comparison</em>
+                    </h2>
+                </div>
+                <!-- 3 Featured Transformation Tabs -->
+                <div id="featured-ba-tabs" class="flex flex-wrap gap-2">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+
+            <div class="ba-wrap rounded-2xl border-2 border-brass/70 shadow-2xl aspect-[16/10] sm:aspect-[16/9] max-h-[560px] w-full bg-ink mb-20 reveal" id="featured-ba">
+                <!-- AFTER Image -->
+                <img id="fba-after" src="" alt="Completed MOMI handover" class="w-full h-full object-cover block">
+                <!-- BEFORE Layer -->
+                <div class="ba-before-layer" id="fba-before-layer">
+                    <img id="fba-before" src="" alt="Existing shell before renovation" class="h-full max-w-none object-cover">
+                </div>
+                <!-- Crisp Labels -->
+                <span class="absolute top-4 left-4 z-20 px-3 py-1 rounded-full bg-oxblood-deep/90 border border-brass text-brass-bright font-mono text-[10px] uppercase tracking-wider">
+                    BEFORE — EXISTING SHELL
+                </span>
+                <span class="absolute top-4 right-4 z-20 px-3 py-1 rounded-full bg-limestone/95 border border-oxblood text-oxblood-deep font-mono text-[10px] uppercase tracking-wider font-bold">
+                    AFTER — MOMI HANDOVER
+                </span>
+                <!-- Brass Handle -->
+                <div class="ba-handle" id="fba-handle">
+                    <div class="w-12 h-12 rounded-full bg-brass-bright border-4 border-oxblood-deep shadow-xl flex items-center justify-center text-oxblood-deep">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 15L5.25 12l3-3m7.5 6l3-3-3-3"/></svg>
+                    </div>
+                </div>
+                <input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after renovation" class="ba-range" id="fba-range">
+            </div>
+
+            <!-- Part B: Pinboard Project Folio Gallery -->
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10 reveal">
+                <div>
+                    <span class="font-mono text-xs uppercase tracking-[0.22em] text-brass-bright">04B // Studio Contact Sheet</span>
+                    <h2 class="font-display text-4xl sm:text-5xl font-bold mt-2">
+                        Pinboard Project <em class="italic font-medium text-brass-bright">Folio</em>
+                    </h2>
+                </div>
+                <div id="folio-filters" class="flex flex-wrap gap-2">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+
+            <div id="folio-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Populated via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 05. CRAFTSMANSHIP LEDGER (SERVICES) ==================== -->
+    <section id="sec-05" data-sec="05" data-sec-name="LEDGER" class="py-20 sm:py-24 bg-limestone drafting-grid border-b border-oxblood/15">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal">
+                <div>
+                    <span class="font-mono text-xs uppercase tracking-[0.22em] text-brass font-bold">05 // Schedule of Trades</span>
+                    <h2 class="font-display text-4xl sm:text-5xl font-bold text-oxblood-deep mt-2">
+                        Craftsmanship <em class="italic font-medium text-brass">Ledger</em>
+                    </h2>
+                </div>
+                <p class="text-sm text-mortar max-w-md">
+                    Click any trade line below to expand full architectural scope, typical timescales, and compliance standards.
+                </p>
+            </div>
+
+            <div id="ledger-list" class="border-t-2 border-oxblood divide-y divide-oxblood/20 reveal">
+                <!-- Populated via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 06. LOCAL SEO TRUST STRIP + INTERACTIVE COVERAGE MAP ==================== -->
+    <section id="sec-06" data-sec="06" data-sec-name="COVERAGE" class="py-20 sm:py-24 bg-stonewarm/70 border-b border-oxblood/15">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+
+            <!-- Accreditation Strip -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 reveal">
+                <div class="p-5 rounded-2xl bg-limestone border border-oxblood/15 text-center">
+                    <span class="block font-mono text-xs font-bold uppercase text-brass">Fully Insured</span>
+                    <span class="block font-display text-2xl font-bold text-oxblood-deep mt-1">&pound;5M Public Liability</span>
+                </div>
+                <div class="p-5 rounded-2xl bg-limestone border border-oxblood/15 text-center">
+                    <span class="block font-mono text-xs font-bold uppercase text-brass">Certified</span>
+                    <span class="block font-display text-2xl font-bold text-oxblood-deep mt-1">Building Regs Compliant</span>
+                </div>
+                <div class="p-5 rounded-2xl bg-limestone border border-oxblood/15 text-center">
+                    <span class="block font-mono text-xs font-bold uppercase text-brass">Transparent</span>
+                    <span class="block font-display text-2xl font-bold text-oxblood-deep mt-1">Fixed-Stage Contracts</span>
+                </div>
+                <div class="p-5 rounded-2xl bg-limestone border border-oxblood/15 text-center">
+                    <span class="block font-mono text-xs font-bold uppercase text-brass">Protected</span>
+                    <span class="block font-display text-2xl font-bold text-oxblood-deep mt-1">10-Year Guarantee</span>
+                </div>
+            </div>
+
+            <!-- Verified Reviews Strip -->
+            <div class="reveal">
+                <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+                    <div>
+                        <span class="font-mono text-xs uppercase tracking-[0.22em] text-brass font-bold">06A // Google &amp; Checkatrade Style Reviews</span>
+                        <h2 class="font-display text-4xl sm:text-5xl font-bold text-oxblood-deep mt-2">
+                            Verified West London <em class="italic font-medium text-brass">Homeowners</em>
+                        </h2>
+                    </div>
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-oxblood text-limestone font-mono text-xs">
+                        <span class="text-brass-bright">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 4.9 / 5.0 (64 Reviews)
+                    </div>
+                </div>
+                <div id="reviews-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+
+            <!-- Interactive SVG Middlesex & West London Coverage Map -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center reveal">
+                <div class="lg:col-span-7 p-4 sm:p-6 rounded-2xl bg-oxblood-deep border-2 border-brass shadow-xl">
+                    <div class="flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.2em] text-brass-bright mb-3 px-2">
+                        <span>06B // MIDDLESEX &amp; WEST LONDON COVERAGE</span>
+                        <span>CLICK ANY PIN</span>
+                    </div>
+                    <svg id="coverage-svg" viewBox="0 0 600 380" class="w-full h-auto rounded-xl bg-[#2E0B11] border border-brass/25" role="img" aria-label="Interactive coverage map centred on Sudbury HQ">
+                        <!-- Subtle Architectural Grid -->
+                        <defs>
+                            <pattern id="mapGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+                                <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(201,151,74,0.12)" stroke-width="1"/>
+                            </pattern>
+                        </defs>
+                        <rect width="600" height="380" fill="url(#mapGrid)" />
+                        <!-- Concentric Radius Rings from Sudbury HQ (320, 195) -->
+                        <circle cx="320" cy="195" r="55" fill="none" stroke="rgba(201,151,74,0.22)" stroke-dasharray="4 4"/>
+                        <circle cx="320" cy="195" r="120" fill="none" stroke="rgba(201,151,74,0.18)" stroke-dasharray="4 4"/>
+                        <circle cx="320" cy="195" r="190" fill="none" stroke="rgba(201,151,74,0.12)" stroke-dasharray="4 4"/>
+                        <!-- Stylized Arterial Roads -->
+                        <path d="M 40 240 Q 200 220 320 195 T 560 175" fill="none" stroke="rgba(245,239,230,0.15)" stroke-width="2"/>
+                        <path d="M 280 30 Q 310 120 320 195 T 390 350" fill="none" stroke="rgba(245,239,230,0.15)" stroke-width="2"/>
+                        <!-- Pins Container (Populated via JS) -->
+                        <g id="map-pins"></g>
+                    </svg>
+                </div>
+
+                <!-- Pin Info Panel -->
+                <div class="lg:col-span-5 p-7 sm:p-8 rounded-2xl bg-limestone border-2 border-oxblood shadow-lg space-y-5" id="map-info-panel">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 07. WEB3FORMS QUOTE FORM & STUDIO DISPATCH ==================== -->
+    <section id="sec-07" data-sec="07" data-sec-name="DISPATCH" class="py-20 sm:py-24 bg-oxblood-deep text-limestone drafting-grid-dark">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+                <span class="font-mono text-xs uppercase tracking-[0.22em] text-brass-bright">07 // Start Your Project</span>
+                <h2 class="font-display text-4xl sm:text-5xl font-bold mt-2">
+                    Request a Free <em class="italic font-medium text-brass-bright">Site Survey &amp; Quote</em>
+                </h2>
+            </div>
+
+            <div class="rounded-2xl bg-limestone text-ink border-2 border-brass shadow-2xl overflow-hidden reveal">
+                <div class="bg-oxblood text-limestone px-6 sm:px-10 py-4 flex flex-wrap items-center justify-between gap-3 font-mono text-[11px] uppercase tracking-[0.18em] border-b border-brass/40">
+                    <span>MOMI CONSTRUCTIONS // DISPATCH DESK</span>
+                    <span class="text-brass-bright">18 CHESTNUT COURT, SUDBURY</span>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12">
+                    <!-- Direct Contact Info -->
+                    <div class="lg:col-span-5 p-7 sm:p-10 bg-stonewarm/70 border-b lg:border-b-0 lg:border-r border-oxblood/15 flex flex-col justify-between gap-8">
+                        <div class="space-y-6">
+                            <div>
+                                <span class="font-mono text-[10px] uppercase tracking-[0.2em] text-brass font-bold">Headquarters</span>
+                                <p id="contact-address" class="font-display text-2xl font-bold text-oxblood-deep mt-1">18 Chestnut Court, Chestnut Ave, Sudbury, Middlesex, UK</p>
+                            </div>
+                            <div>
+                                <span class="font-mono text-[10px] uppercase tracking-[0.2em] text-brass font-bold">Telephone</span>
+                                <div class="mt-2 flex flex-wrap items-center gap-2.5">
+                                    <a href="tel:+447588621701" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-oxblood hover:bg-oxblood-deep text-limestone font-mono text-sm font-bold transition">
+                                        +44 7588 621701
+                                    </a>
+                                    <button type="button" id="copy-phone-btn" class="px-3 py-2.5 rounded-xl border border-oxblood/25 text-oxblood-deep hover:bg-oxblood/10 font-mono text-xs transition">
+                                        Copy
+                                    </button>
+                                    <span id="copy-toast" class="hidden font-mono text-xs text-oxblood font-bold">Copied!</span>
+                                </div>
+                            </div>
+                            <div>
+                                <span class="font-mono text-[10px] uppercase tracking-[0.2em] text-brass font-bold">Email</span>
+                                <p id="contact-email" class="font-mono text-sm text-oxblood-deep mt-1">enquiries@momiconstructions.co.uk</p>
+                            </div>
+                        </div>
+                        <div class="pt-5 border-t border-oxblood/15 font-mono text-xs text-mortar">
+                            Mon–Sat: 08:00 – 18:00 • Free No-Obligation Site Visits
+                        </div>
+                    </div>
+
+                    <!-- Web3Forms Quote Form -->
+                    <div class="lg:col-span-7 p-7 sm:p-10">
+                        <!--
+                            WEB3FORMS LIVE SETUP:
+                            1. Get your free Access Key at https://web3forms.com/
+                            2. Replace YOUR_WEB3FORMS_ACCESS_KEY below (or inside data/site-data.json).
+                        -->
+                        <form id="quote-form" action="https://api.web3forms.com/submit" method="POST" class="space-y-4">
+                            <input type="hidden" name="access_key" id="web3forms-key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+                            <input type="hidden" name="subject" value="New Quote Request — MOMI Constructions">
+                            <input type="checkbox" name="botcheck" class="hidden" style="display:none;">
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="q-name" class="block font-mono text-[10px] uppercase tracking-wider text-mortar mb-1">Full Name *</label>
+                                    <input type="text" id="q-name" name="name" required placeholder="e.g. James Patel" class="w-full px-4 py-3 rounded-xl bg-stonewarm/40 border border-oxblood/20 text-sm focus:outline-none focus:border-oxblood">
+                                </div>
+                                <div>
+                                    <label for="q-phone" class="block font-mono text-[10px] uppercase tracking-wider text-mortar mb-1">Phone Number *</label>
+                                    <input type="tel" id="q-phone" name="phone" required placeholder="+44 7..." class="w-full px-4 py-3 rounded-xl bg-stonewarm/40 border border-oxblood/20 text-sm focus:outline-none focus:border-oxblood">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="q-email" class="block font-mono text-[10px] uppercase tracking-wider text-mortar mb-1">Email Address *</label>
+                                    <input type="email" id="q-email" name="email" required placeholder="you@example.co.uk" class="w-full px-4 py-3 rounded-xl bg-stonewarm/40 border border-oxblood/20 text-sm focus:outline-none focus:border-oxblood">
+                                </div>
+                                <div>
+                                    <label for="q-postcode" class="block font-mono text-[10px] uppercase tracking-wider text-mortar mb-1">Postcode *</label>
+                                    <input type="text" id="q-postcode" name="postcode" required placeholder="e.g. HA0, W5, HA1" class="w-full px-4 py-3 rounded-xl bg-stonewarm/40 border border-oxblood/20 text-sm focus:outline-none focus:border-oxblood">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="q-service" class="block font-mono text-[10px] uppercase tracking-wider text-mortar mb-1">Project Type</label>
+                                <select id="q-service" name="service" class="w-full px-4 py-3 rounded-xl bg-stonewarm/40 border border-oxblood/20 text-sm focus:outline-none focus:border-oxblood">
+                                    <option value="Rear/Side Extension">Rear / Side Extension</option>
+                                    <option value="Full House Renovation">Full House Renovation</option>
+                                    <option value="Bespoke Kitchen Remodel">Bespoke Kitchen Remodel</option>
+                                    <option value="Loft Conversion">Loft Conversion</option>
+                                    <option value="New Home Build">New Home Build</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="q-message" class="block font-mono text-[10px] uppercase tracking-wider text-mortar mb-1">Project Summary &amp; Specs *</label>
+                                <textarea id="q-message" name="message" rows="4" required placeholder="Tell us about your build plans, target start date, and any architectural drawings..." class="w-full px-4 py-3 rounded-xl bg-stonewarm/40 border border-oxblood/20 text-sm focus:outline-none focus:border-oxblood"></textarea>
+                            </div>
+
+                            <div id="form-status" class="hidden p-4 rounded-xl text-sm font-medium border" role="status"></div>
+
+                            <button type="submit" id="form-submit" class="w-full py-4 rounded-full bg-oxblood hover:bg-oxblood-deep text-limestone font-mono text-xs font-bold uppercase tracking-[0.18em] shadow-lg transition">
+                                Send Quote Request
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-limestone border-t border-oxblood/15 py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-xs text-mortar">
+            <p>&copy; <span id="year"></span> MOMI Constructions • 18 Chestnut Court, Chestnut Ave, Sudbury, Middlesex, UK</p>
+            <p>momiconstructions.co.uk • +44 7588 621701</p>
+        </div>
+    </footer>
+
+    <!-- ==================== FLOATING WHATSAPP QUICK-QUOTE BUTTON ==================== -->
+    <a id="whatsapp-fab"
+       href="https://wa.me/447588621701?text=Hello%20MOMI%20Constructions%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20a%20building%20project."
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Quick Quote on WhatsApp"
+       class="fixed bottom-5 right-5 z-50 group flex items-center gap-3">
+        <span class="hidden sm:inline-block px-3.5 py-2 rounded-full bg-oxblood-deep text-limestone border border-brass font-mono text-[11px] shadow-xl opacity-95 group-hover:opacity-100 transition">
+            Quick Quote on WhatsApp
+        </span>
+        <span class="w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-white shadow-2xl flex items-center justify-center border-2 border-limestone transition transform group-hover:scale-105">
+            <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+        </span>
+    </a>
+
+    <!-- ==================== ARCHITECTURAL DOSSIER LIGHTBOX ==================== -->
+    <div id="lightbox" class="fixed inset-0 z-50 hidden bg-black/90 backdrop-blur-md flex items-center justify-center p-4 sm:p-8" role="dialog" aria-modal="true" aria-labelledby="lb-title">
+        <button id="lb-close" type="button" aria-label="Close dossier" class="absolute top-5 right-5 p-3 rounded-full bg-oxblood text-limestone border border-brass hover:bg-oxblood-deep z-30">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+        <button id="lb-prev" type="button" aria-label="Previous project" class="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 p-3 rounded-full bg-oxblood text-limestone border border-brass hover:bg-oxblood-deep z-30">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5"/></svg>
+        </button>
+        <button id="lb-next" type="button" aria-label="Next project" class="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 p-3 rounded-full bg-oxblood text-limestone border border-brass hover:bg-oxblood-deep z-30">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5"/></svg>
+        </button>
+
+        <div class="max-w-5xl w-full bg-limestone rounded-2xl border-2 border-brass overflow-hidden shadow-2xl grid grid-cols-1 lg:grid-cols-12">
+            <!-- Media Side (Supports Single Image OR Interactive Before/After Slider) -->
+            <div class="lg:col-span-7 bg-oxblood-deep relative min-h-[280px] max-h-[55vh] lg:max-h-[75vh] overflow-hidden" id="lb-media-wrap">
+                <!-- Single Image View -->
+                <img id="lb-single-img" src="" alt="" class="w-full h-full object-cover">
+                <!-- Before/After Slider View (Shown for Renovation Projects) -->
+                <div id="lb-ba-wrap" class="ba-wrap hidden w-full h-full min-h-[300px]">
+                    <img id="lb-ba-after" src="" alt="After renovation" class="w-full h-full object-cover block">
+                    <div class="ba-before-layer" id="lb-ba-before-layer">
+                        <img id="lb-ba-before" src="" alt="Before renovation" class="h-full max-w-none object-cover">
+                    </div>
+                    <span class="absolute top-3 left-3 z-20 px-2.5 py-1 rounded-full bg-oxblood-deep/90 text-brass-bright font-mono text-[9px] uppercase">BEFORE</span>
+                    <span class="absolute top-3 right-3 z-20 px-2.5 py-1 rounded-full bg-limestone/95 text-oxblood-deep font-mono text-[9px] uppercase font-bold">AFTER</span>
+                    <div class="ba-handle" id="lb-ba-handle">
+                        <div class="w-10 h-10 rounded-full bg-brass-bright border-2 border-oxblood-deep flex items-center justify-center text-oxblood-deep shadow-lg">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 15L5.25 12l3-3m7.5 6l3-3-3-3"/></svg>
+                        </div>
+                    </div>
+                    <input type="range" min="0" max="100" value="50" aria-label="Compare before and after" class="ba-range" id="lb-ba-range">
+                </div>
+            </div>
+
+            <!-- Dossier Details -->
+            <div class="lg:col-span-5 p-6 sm:p-8 flex flex-col justify-between text-ink">
+                <div>
+                    <div class="flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.2em] text-brass font-bold mb-2">
+                        <span id="lb-plate"></span>
+                        <span id="lb-year"></span>
+                    </div>
+                    <h3 id="lb-title" class="font-display text-3xl font-bold text-oxblood-deep leading-tight"></h3>
+                    <p id="lb-location" class="font-mono text-xs text-mortar mt-1 mb-5"></p>
+                    <p id="lb-summary" class="text-sm text-ink/85 leading-relaxed border-t border-oxblood/15 pt-4"></p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-oxblood/15 flex items-center justify-between">
+                    <span id="lb-cat" class="font-mono text-[10px] uppercase tracking-wider px-3 py-1 rounded-full bg-stonewarm text-oxblood-deep font-bold"></span>
+                    <a href="#sec-07" id="lb-quote-link" class="font-mono text-xs font-bold uppercase tracking-wider text-oxblood hover:text-brass">Quote Similar &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== JAVASCRIPT (PAGES CMS-READY ARCHITECTURE) ==================== -->
+    <script>
+        /* =========================================================================
+           PAGES CMS-READY DATA STORE
+           When deployed with Pages CMS (.pages.yml editing data/site-data.json),
+           the page automatically fetches './data/site-data.json' and merges it
+           over DEFAULT_SITE_DATA with zero code edits required.
+        ========================================================================= */
+        const DEFAULT_SITE_DATA = {
+            business: {
+                name: "MOMI Constructions",
+                phone: "+44 7588 621701",
+                whatsappNumber: "447588621701",
+                email: "enquiries@momiconstructions.co.uk",
+                address: "18 Chestnut Court, Chestnut Ave, Sudbury, Middlesex, UK",
+                web3formsKey: "YOUR_WEB3FORMS_ACCESS_KEY"
+            },
+            hero: {
+                badge: "Sudbury, Middlesex & West London • Master Builders",
+                headline: 'British Craftsmanship, <em class="italic font-medium text-brass">Built for Generations.</em>',
+                subcopy: "From sunlit rear extensions and Victorian house renovations to bespoke kitchen remodelling and ground-up home building—delivered on fixed-stage contracts across Middlesex & West London.",
+                image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85"
+            },
+            processStages: [
+                {
+                    code: "01",
+                    title: "Site Survey",
+                    duration: "Week 1",
+                    deliverables: ["Laser-measured property survey", "Structural feasibility & RSJ assessment", "Itemised fixed-stage quotation"],
+                    checkpoint: "Client approves scope, budget, and provisional start date."
+                },
+                {
+                    code: "02",
+                    title: "Planning & Building Regs",
+                    duration: "Weeks 2–6",
+                    deliverables: ["Architectural drawings & structural calculations", "Local authority planning / Permitted Development", "Party Wall notices & Building Control submission"],
+                    checkpoint: "Full statutory sign-off secured before groundworks begin."
+                },
+                {
+                    code: "03",
+                    title: "Structural Build",
+                    duration: "Weeks 7–14",
+                    deliverables: ["Foundations, drainage & damp-proof membranes", "Masonry, RSJ steel beams & roof structure", "Weathertight glazing, bi-folds & skylights"],
+                    checkpoint: "Building Control structural inspection & mid-build walkthrough."
+                },
+                {
+                    code: "04",
+                    title: "Architectural Finishes",
+                    duration: "Weeks 15–18",
+                    deliverables: ["First & second fix electrics, plumbing & UFH", "Plastering, bespoke joinery & kitchen installation", "Stone worktops, tiling & heritage decorating"],
+                    checkpoint: "Pre-handover snagging walk with site manager."
+                },
+                {
+                    code: "05",
+                    title: "Keys & Handover",
+                    duration: "Final Week",
+                    deliverables: ["Building Control completion certificate", "NICEIC electrical & Gas Safe certificates", "10-year structural workmanship guarantee"],
+                    checkpoint: "Final key handover and post-completion aftercare."
+                }
+            ],
+            calculatorRates: {
+                types: {
+                    "Rear/Side Extension": { ratePerSqm: 2350, baseWeeks: 11 },
+                    "Full House Renovation": { ratePerSqm: 1650, baseWeeks: 12 },
+                    "Bespoke Kitchen Remodel": { ratePerSqm: 1950, baseWeeks: 6 },
+                    "Loft Conversion": { ratePerSqm: 2150, baseWeeks: 9 },
+                    "New Home Build": { ratePerSqm: 2650, baseWeeks: 26 }
+                },
+                tiers: {
+                    "Architectural Standard": { mult: 1.0, desc: "Durable & Compliant" },
+                    "Heritage Bespoke": { mult: 1.18, desc: "Custom Joinery & Stone" },
+                    "Turnkey Luxury": { mult: 1.38, desc: "Full Designer Spec" }
+                },
+                addons: {
+                    steel: 8500,
+                    ufh: 4500,
+                    drawings: 3200
+                }
+            },
+            featuredSliders: [
+                {
+                    label: "01. Sudbury Rear Extension",
+                    beforeImage: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1400&q=80",
+                    afterImage: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85"
+                },
+                {
+                    label: "02. Ealing Bespoke Kitchen",
+                    beforeImage: "https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=1400&q=80",
+                    afterImage: "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1400&q=85"
+                },
+                {
+                    label: "03. Harrow Full Renovation",
+                    beforeImage: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1400&q=80",
+                    afterImage: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85"
+                }
+            ],
+            projects: [
+                {
+                    plate: "PLATE 01",
+                    title: "Sudbury Glass Rear Extension",
+                    category: "Extensions",
+                    location: "Sudbury, HA0",
+                    year: "2025",
+                    image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80",
+                    beforeImage: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=80",
+                    afterImage: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80",
+                    summary: "Single-storey rear extension with RSJ steel box frame, pitched architectural skylights, and flush-threshold aluminium bi-folds."
+                },
+                {
+                    plate: "PLATE 02",
+                    title: "Ealing Victorian Restoration",
+                    category: "Renovations",
+                    location: "Ealing, W5",
+                    year: "2025",
+                    image: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80",
+                    beforeImage: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80",
+                    afterImage: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80",
+                    summary: "Full-property refurbishment restoring period plaster cornicing while adding wet underfloor heating, rewiring, and bespoke alcove joinery."
+                },
+                {
+                    plate: "PLATE 03",
+                    title: "Shaker & Quartz Kitchen",
+                    category: "Kitchens",
+                    location: "Wembley, HA9",
+                    year: "2024",
+                    image: "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1200&q=80",
+                    beforeImage: "https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=1200&q=80",
+                    afterImage: "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1200&q=80",
+                    summary: "Load-bearing wall removal creating an open-plan shaker kitchen with Calacatta quartz island, brass taps, and concealed pantry."
+                },
+                {
+                    plate: "PLATE 04",
+                    title: "Harrow Hill Detached Build",
+                    category: "New Builds",
+                    location: "Harrow, HA1",
+                    year: "2025",
+                    image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+                    summary: "Ground-up five-bedroom residence combining traditional London stock brickwork with triple-glazed fenestration and air-source heating."
+                },
+                {
+                    plate: "PLATE 05",
+                    title: "Double-Storey Side Addition",
+                    category: "Extensions",
+                    location: "Pinner, HA5",
+                    year: "2024",
+                    image: "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=1200&q=80",
+                    summary: "Two-storey side and rear extension adding a family dining space below and a principal bedroom suite with vaulted ceiling above."
+                },
+                {
+                    plate: "PLATE 06",
+                    title: "Chiswick Island Kitchen",
+                    category: "Kitchens",
+                    location: "Chiswick, W4",
+                    year: "2025",
+                    image: "https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=1200&q=80",
+                    summary: "Architectural kitchen remodelling featuring custom oak cabinetry, recessed linear LEDs, and seamless limestone flooring."
+                },
+                {
+                    plate: "PLATE 07",
+                    title: "Edwardian Semi Refurbishment",
+                    category: "Renovations",
+                    location: "Harrow, HA2",
+                    year: "2024",
+                    image: "https://images.unsplash.com/photo-1600573472591-ee6b68d14c68?auto=format&fit=crop&w=1200&q=80",
+                    beforeImage: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80",
+                    afterImage: "https://images.unsplash.com/photo-1600573472591-ee6b68d14c68?auto=format&fit=crop&w=1200&q=80",
+                    summary: "Complete 12-week internal transformation including structural steels, staircase restoration, and three marble-tiled bathrooms."
+                },
+                {
+                    plate: "PLATE 08",
+                    title: "Modern Townhouse Build",
+                    category: "New Builds",
+                    location: "Ruislip, HA4",
+                    year: "2025",
+                    image: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80",
+                    summary: "Turnkey new home build featuring precision masonry, acoustic insulation, landscaped courtyard, and full Building Control sign-off."
+                }
+            ],
+            services: [
+                {
+                    code: "01",
+                    name: "House Renovations",
+                    tag: "Full Turnkey Refurbishment",
+                    summary: "Complete structural and cosmetic refurbishments for Victorian, Edwardian, and 1930s homes across Middlesex & West London.",
+                    specs: ["Full strip-out & RSJ steel reconfigurations", "Rewiring, central heating & wet underfloor systems", "Heritage plastering, bespoke joinery & decorating"]
+                },
+                {
+                    code: "02",
+                    name: "Rear & Side Extensions",
+                    tag: "Single & Double Storey",
+                    summary: "Light-filled rear, wrap-around, and double-storey extensions engineered to maximise living space and property value.",
+                    specs: ["Deep foundations, drainage & brickwork matching", "Structural steelwork, roof lanterns & bi-fold doors", "Full Building Control inspections & sign-off"]
+                },
+                {
+                    code: "03",
+                    name: "Bespoke Kitchen Remodelling",
+                    tag: "Open-Plan Living",
+                    summary: "Architectural kitchen-diners combining structural knock-throughs with precision cabinetry, stone worktops, and lighting.",
+                    specs: ["Load-bearing wall removals & utility integration", "Custom islands, quartz/marble templating & plumbing", "Recessed architectural lighting & stone flooring"]
+                },
+                {
+                    code: "04",
+                    name: "New Home Building",
+                    tag: "Ground-Up Construction",
+                    summary: "End-to-end residential new builds managed from groundworks and superstructure through to final landscaping.",
+                    specs: ["Piling, groundworks & thermal-efficient masonry", "Roofing, triple-glazing & renewable heating", "10-year structural workmanship guarantee"]
+                }
+            ],
+            reviews: [
+                {
+                    source: "Google Review",
+                    author: "R. & S. Sharma",
+                    postcode: "HA0 • Sudbury",
+                    project: "Full House Renovation",
+                    quote: "They completed our full renovation in just 3 months and treated us like family. Clean site every evening and zero hidden extras."
+                },
+                {
+                    source: "Checkatrade Verified",
+                    author: "D. Henderson",
+                    postcode: "W5 • Ealing",
+                    project: "Rear Extension & Kitchen",
+                    quote: "Superb brickwork and steelwork on our 6m rear extension. Building Control passed every stage first time without a single snag."
+                },
+                {
+                    source: "Google Review",
+                    author: "M. & K. Patel",
+                    postcode: "HA1 • Harrow",
+                    project: "Kitchen Remodel & UFH",
+                    quote: "From the initial site survey to the final brass light switch, MOMI's attention to detail was unmatched. Worth every penny."
+                }
+            ],
+            coveragePins: [
+                { name: "Sudbury (HQ)", postcode: "HA0", x: 320, y: 195, hq: true, distance: "0 miles (HQ)", response: "Same-Day Survey", recent: "Rear glass extension & full Victorian refurbishments on Chestnut Ave & Sudbury Hill." },
+                { name: "Wembley", postcode: "HA9", x: 375, y: 175, distance: "1.8 miles", response: "Within 24 hrs", recent: "Open-plan shaker kitchen remodels & double-storey side additions." },
+                { name: "Harrow", postcode: "HA1", x: 265, y: 130, distance: "2.4 miles", response: "Within 24 hrs", recent: "Detached new home build & Edwardian semi-detached full renovation." },
+                { name: "Ealing", postcode: "W5", x: 365, y: 270, distance: "3.9 miles", response: "Within 24 hrs", recent: "Victorian terrace restoration, RSJ knock-throughs & loft conversions." },
+                { name: "Pinner", postcode: "HA5", x: 195, y: 85, distance: "4.8 miles", response: "Within 48 hrs", recent: "Two-storey wrap-around extension & bespoke oak joinery." },
+                { name: "Ruislip", postcode: "HA4", x: 135, y: 145, distance: "5.6 miles", response: "Within 48 hrs", recent: "Contemporary townhouse new build & landscaped courtyard." },
+                { name: "Chiswick", postcode: "W4", x: 445, y: 295, distance: "6.2 miles", response: "Within 48 hrs", recent: "Architectural island kitchen remodel & limestone flooring." },
+                { name: "Uxbridge", postcode: "UB8", x: 80, y: 220, distance: "7.8 miles", response: "Within 48 hrs", recent: "Structural steel extensions & complete residential refurbishments." }
+            ]
+        };
+
+        let SITE_DATA = structuredClone(DEFAULT_SITE_DATA);
+
+        async function loadCmsData() {
+            try {
+                const res = await fetch('./data/site-data.json', { cache: 'no-store' });
+                if (res.ok) {
+                    const external = await res.json();
+                    SITE_DATA = { ...DEFAULT_SITE_DATA, ...external };
+                }
+            } catch {
+                // Standalone fallback to DEFAULT_SITE_DATA
+            }
+            initApp();
+        }
+
+        function initApp() {
+            document.getElementById('year').textContent = new Date().getFullYear();
+
+            // Hydrate Business & Hero Fields
+            document.getElementById('hero-badge').textContent = SITE_DATA.hero.badge;
+            document.getElementById('hero-headline').innerHTML = SITE_DATA.hero.headline;
+            document.getElementById('hero-subcopy').textContent = SITE_DATA.hero.subcopy;
+            document.getElementById('hero-image').src = SITE_DATA.hero.image;
+            document.getElementById('contact-address').textContent = SITE_DATA.business.address;
+            document.getElementById('contact-email').textContent = SITE_DATA.business.email;
+            document.getElementById('web3forms-key').value = SITE_DATA.business.web3formsKey;
+
+            initScrollRuler();
+            initMobileMenu();
+            initHeroTilt();
+            initProcessTimeline();
+            initCostCalculator();
+            initFeaturedBA();
+            initPinboardFolio();
+            initCraftsmanshipLedger();
+            initReviewsAndMap();
+            initContactForm();
+            initScrollReveal();
+        }
+
+        // ==================== SCROLL RULER ====================
+        function initScrollRuler() {
+            const fill = document.getElementById('scroll-ruler-fill');
+            const measure = document.getElementById('ruler-measure');
+            const secEl = document.getElementById('ruler-sec');
+            const secNameEl = document.getElementById('ruler-sec-name');
+            const sections = Array.from(document.querySelectorAll('section[data-sec]'));
+
+            window.addEventListener('scroll', () => {
+                const y = window.scrollY;
+                const max = document.documentElement.scrollHeight - window.innerHeight;
+                const pct = max > 0 ? Math.min(100, Math.max(0, (y / max) * 100)) : 0;
+                fill.style.width = `${pct}%`;
+                const metres = (pct * 0.18).toFixed(2);
+                const mm = Math.round(pct * 180);
+                measure.textContent = `${metres} m / ${mm} mm`;
+
+                const current = sections.findLast(s => s.offsetTop - 160 <= y) || sections[0];
+                if (current) {
+                    secEl.textContent = current.dataset.sec;
+                    secNameEl.textContent = current.dataset.secName;
+                }
+            }, { passive: true });
+        }
+
+        // ==================== MOBILE MENU ====================
+        function initMobileMenu() {
+            const btn = document.getElementById('mobile-menu-btn');
+            const menu = document.getElementById('mobile-menu');
+            const openIcon = document.getElementById('icon-open');
+            const closeIcon = document.getElementById('icon-close');
+            const toggle = () => {
+                const hidden = menu.classList.toggle('hidden');
+                openIcon.classList.toggle('hidden', !hidden);
+                closeIcon.classList.toggle('hidden', hidden);
+            };
+            btn.addEventListener('click', toggle);
+            document.querySelectorAll('.mob-link').forEach(l => l.addEventListener('click', () => {
+                if (!menu.classList.contains('hidden')) toggle();
+            }));
+        }
+
+        // ==================== HERO 3D TILT ====================
+        function initHeroTilt() {
+            const wrap = document.getElementById('hero-tilt-wrap');
+            const card = document.getElementById('hero-tilt-card');
+            if (!wrap || !card) return;
+            wrap.addEventListener('mousemove', (e) => {
+                const r = wrap.getBoundingClientRect();
+                const x = (e.clientX - r.left) / r.width - 0.5;
+                const y = (e.clientY - r.top) / r.height - 0.5;
+                card.style.transform = `rotateY(${x * 11}deg) rotateX(${-y * 11}deg)`;
+            });
+            wrap.addEventListener('mouseleave', () => {
+                card.style.transform = 'rotateY(0deg) rotateX(0deg)';
+            });
+        }
+
+        // ==================== 5-STAGE BUILD PROCESS TIMELINE ====================
+        function initProcessTimeline() {
+            const stagesEl = document.getElementById('timeline-stages');
+            const cardEl = document.getElementById('site-log-card');
+            const progressEl = document.getElementById('timeline-progress');
+
+            function selectStage(idx) {
+                const stages = SITE_DATA.processStages;
+                const s = stages[idx];
+                progressEl.style.width = `${((idx + 0.5) / stages.length) * 100}%`;
+
+                stagesEl.innerHTML = stages.map((st, i) => `
+                    <button type="button" data-stage="${i}" class="stage-btn flex flex-col items-start md:items-center text-left md:text-center p-3 rounded-xl border-2 transition ${i === idx ? 'bg-oxblood text-limestone border-oxblood shadow-md' : 'bg-limestone text-oxblood-deep border-oxblood/15 hover:border-oxblood'}">
+                        <span class="w-8 h-8 rounded-full flex items-center justify-center font-mono text-xs font-bold mb-2 ${i === idx ? 'bg-brass-bright text-oxblood-deep' : 'bg-stonewarm text-oxblood-deep'}">${st.code}</span>
+                        <span class="font-display text-lg font-bold leading-tight">${st.title}</span>
+                        <span class="font-mono text-[10px] opacity-75 mt-0.5">${st.duration}</span>
+                    </button>
+                `).join('');
+
+                stagesEl.querySelectorAll('.stage-btn').forEach(b => {
+                    b.addEventListener('click', () => selectStage(Number(b.dataset.stage)));
+                });
+
+                cardEl.innerHTML = `
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+                        <div class="lg:col-span-5">
+                            <span class="font-mono text-[11px] uppercase tracking-[0.2em] text-brass font-bold">SITE LOG // STAGE ${s.code} OF 05</span>
+                            <h3 class="font-display text-3xl sm:text-4xl font-bold text-oxblood-deep mt-1">${s.title}</h3>
+                            <p class="font-mono text-xs text-mortar mt-1">Typical Window: ${s.duration}</p>
+                            <div class="mt-5 p-4 rounded-xl bg-stonewarm/70 border border-oxblood/15">
+                                <span class="block font-mono text-[10px] uppercase tracking-wider text-brass font-bold mb-1">Client Checkpoint</span>
+                                <p class="text-sm text-oxblood-deep font-medium">${s.checkpoint}</p>
+                            </div>
+                        </div>
+                        <div class="lg:col-span-7">
+                            <span class="block font-mono text-[11px] uppercase tracking-[0.2em] text-mortar mb-3">Key Deliverables</span>
+                            <ul class="space-y-3">
+                                ${s.deliverables.map((d, i) => `
+                                    <li class="flex items-start gap-3 p-3.5 rounded-xl bg-stonewarm/40 border border-oxblood/10 text-sm text-ink">
+                                        <span class="font-mono text-xs font-bold text-brass">0${i + 1}</span>
+                                        <span>${d}</span>
+                                    </li>
+                                `).join('')}
+                            </ul>
+                        </div>
+                    </div>
+                `;
+            }
+            selectStage(0);
+        }
+
+        // ==================== BALLPARK COST CALCULATOR ====================
+        function initCostCalculator() {
+            const rates = SITE_DATA.calculatorRates;
+            const state = {
+                type: "Rear/Side Extension",
+                area: 45,
+                tier: "Heritage Bespoke",
+                addons: new Set()
+            };
+
+            const typesEl = document.getElementById('calc-types');
+            const tiersEl = document.getElementById('calc-tiers');
+            const areaSlider = document.getElementById('calc-area');
+            const areaVal = document.getElementById('calc-area-val');
+            const priceEl = document.getElementById('calc-price-range');
+            const weeksEl = document.getElementById('calc-weeks');
+            const waFab = document.getElementById('whatsapp-fab');
+
+            function renderControls() {
+                typesEl.innerHTML = Object.keys(rates.types).map(t => `
+                    <button type="button" data-type="${t}" class="px-4 py-2.5 rounded-full font-mono text-xs font-bold border-2 transition ${state.type === t ? 'bg-oxblood text-limestone border-oxblood' : 'bg-stonewarm/60 text-oxblood-deep border-oxblood/15 hover:border-oxblood'}">${t}</button>
+                `).join('');
+                typesEl.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+                    state.type = b.dataset.type;
+                    renderControls();
+                    calculate();
+                }));
+
+                tiersEl.innerHTML = Object.entries(rates.tiers).map(([name, info]) => `
+                    <button type="button" data-tier="${name}" class="p-3.5 rounded-xl border-2 text-left transition ${state.tier === name ? 'bg-oxblood text-limestone border-oxblood' : 'bg-stonewarm/60 text-oxblood-deep border-oxblood/15 hover:border-oxblood'}">
+                        <span class="block font-display text-lg font-bold leading-tight">${name}</span>
+                        <span class="block font-mono text-[10px] opacity-80 mt-0.5">${info.desc}</span>
+                    </button>
+                `).join('');
+                tiersEl.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+                    state.tier = b.dataset.tier;
+                    renderControls();
+                    calculate();
+                }));
+            }
+
+            function formatGBP(n) {
+                return '£' + Math.round(n / 500) * 500 >= 1000
+                    ? '£' + (Math.round(n / 500) * 500).toLocaleString('en-GB')
+                    : '£' + Math.round(n).toLocaleString('en-GB');
+            }
+
+            function calculate() {
+                areaVal.innerHTML = `${state.area} m&sup2;`;
+                const tInfo = rates.types[state.type];
+                const tierMult = rates.tiers[state.tier].mult;
+                let addonTotal = 0;
+                state.addons.forEach(a => { addonTotal += (rates.addons[a] || 0); });
+
+                const mid = (state.area * tInfo.ratePerSqm * tierMult) + addonTotal;
+                const low = mid * 0.9;
+                const high = mid * 1.1;
+                const minW = Math.max(4, Math.round(tInfo.baseWeeks * (0.7 + state.area / 110) * (tierMult > 1.2 ? 1.15 : 1)));
+                const maxW = minW + (state.type === 'New Home Build' ? 6 : 3);
+
+                priceEl.textContent = `${formatGBP(low)} – ${formatGBP(high)}`;
+                weeksEl.textContent = `${minW}–${maxW} Weeks`;
+
+                const addonList = state.addons.size ? Array.from(state.addons).join(', ') : 'None';
+                const summary = `Hello MOMI Constructions, I used your calculator for a ${state.type} (${state.area}m², ${state.tier}, Add-ons: ${addonList}). Ballpark: ${priceEl.textContent} (${weeksEl.textContent}). I'd like to book a free site survey.`;
+                waFab.href = `https://wa.me/${SITE_DATA.business.whatsappNumber}?text=${encodeURIComponent(summary)}`;
+                return { summary };
+            }
+
+            areaSlider.addEventListener('input', (e) => {
+                state.area = Number(e.target.value);
+                calculate();
+            });
+            document.querySelectorAll('.calc-addon').forEach(cb => {
+                cb.addEventListener('change', () => {
+                    if (cb.checked) state.addons.add(cb.value);
+                    else state.addons.delete(cb.value);
+                    calculate();
+                });
+            });
+
+            document.getElementById('send-estimate-btn').addEventListener('click', () => {
+                const { summary } = calculate();
+                document.getElementById('q-service').value = state.type;
+                document.getElementById('q-message').value = summary;
+                document.getElementById('sec-07').scrollIntoView({ behavior: 'smooth' });
+                document.getElementById('q-name').focus();
+            });
+
+            renderControls();
+            calculate();
+        }
+
+        // ==================== FEATURED BEFORE/AFTER SLIDER ====================
+        function bindBASlider(wrapId, beforeLayerId, beforeImgId, handleId, rangeId) {
+            const wrap = document.getElementById(wrapId);
+            const layer = document.getElementById(beforeLayerId);
+            const img = document.getElementById(beforeImgId);
+            const handle = document.getElementById(handleId);
+            const range = document.getElementById(rangeId);
+            const sync = () => { img.style.width = `${wrap.offsetWidth}px`; };
+            range.addEventListener('input', (e) => {
+                layer.style.width = `${e.target.value}%`;
+                handle.style.left = `${e.target.value}%`;
+            });
+            window.addEventListener('resize', sync);
+            return { sync, reset: () => { range.value = 50; layer.style.width = '50%'; handle.style.left = '50%'; sync(); } };
+        }
+
+        function initFeaturedBA() {
+            const tabsEl = document.getElementById('featured-ba-tabs');
+            const afterImg = document.getElementById('fba-after');
+            const beforeImg = document.getElementById('fba-before');
+            const ctrl = bindBASlider('featured-ba', 'fba-before-layer', 'fba-before', 'fba-handle', 'fba-range');
+
+            function selectTab(idx) {
+                const item = SITE_DATA.featuredSliders[idx];
+                afterImg.src = item.afterImage;
+                beforeImg.src = item.beforeImage;
+                ctrl.reset();
+                tabsEl.innerHTML = SITE_DATA.featuredSliders.map((s, i) => `
+                    <button type="button" data-idx="${i}" class="px-4 py-2 rounded-full font-mono text-xs uppercase tracking-wider border-2 transition ${i === idx ? 'bg-brass-bright text-oxblood-deep border-brass-bright font-bold' : 'border-brass/40 text-limestone/85 hover:border-brass-bright'}">${s.label}</button>
+                `).join('');
+                tabsEl.querySelectorAll('button').forEach(b => b.addEventListener('click', () => selectTab(Number(b.dataset.idx))));
+            }
+            selectTab(0);
+        }
+
+        // ==================== PINBOARD PROJECT FOLIO + LIGHTBOX ====================
+        function initPinboardFolio() {
+            const filtersEl = document.getElementById('folio-filters');
+            const gridEl = document.getElementById('folio-grid');
+            const categories = ["All", "Extensions", "Kitchens", "Renovations", "New Builds"];
+            let visible = [...SITE_DATA.projects];
+            let activeIdx = 0;
+
+            const lb = document.getElementById('lightbox');
+            const lbSingle = document.getElementById('lb-single-img');
+            const lbBAWrap = document.getElementById('lb-ba-wrap');
+            const lbCtrl = bindBASlider('lb-ba-wrap', 'lb-ba-before-layer', 'lb-ba-before', 'lb-ba-handle', 'lb-ba-range');
+
+            function renderFilters(activeCat) {
+                filtersEl.innerHTML = categories.map(c => `
+                    <button type="button" data-cat="${c}" class="px-4 py-2 rounded-full font-mono text-xs uppercase tracking-wider border-2 transition ${c === activeCat ? 'bg-brass-bright text-oxblood-deep border-brass-bright font-bold' : 'border-brass/35 text-limestone/85 hover:border-brass-bright'}">${c}</button>
+                `).join('');
+                filtersEl.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+                    renderFilters(b.dataset.cat);
+                    renderGrid(b.dataset.cat);
+                }));
+            }
+
+            function renderGrid(cat) {
+                visible = cat === 'All' ? [...SITE_DATA.projects] : SITE_DATA.projects.filter(p => p.category === cat);
+                gridEl.innerHTML = visible.map((p, idx) => `
+                    <button type="button" data-pidx="${idx}" class="pin-card relative text-left bg-limestone text-ink p-3.5 pb-5 rounded-xl border-2 border-brass/50 hover:border-brass-bright shadow-xl focus:outline-none">
+                        <span class="absolute -top-2.5 left-1/2 -translate-x-1/2 w-5 h-5 rounded-full bg-brass-bright border-2 border-oxblood-deep shadow-sm z-10"></span>
+                        <div class="relative aspect-[4/3] w-full overflow-hidden rounded-lg bg-oxblood-deep">
+                            <img src="${p.image}" alt="${p.title}" loading="lazy" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/800x600/3F1018/C9974A?text=${encodeURIComponent(p.title)}'">
+                            ${p.beforeImage ? `<span class="absolute top-2.5 right-2.5 px-2.5 py-1 rounded-full bg-oxblood-deep/90 border border-brass text-brass-bright font-mono text-[9px] uppercase font-bold">Before / After</span>` : ''}
+                        </div>
+                        <div class="pt-4 px-1">
+                            <div class="flex items-center justify-between font-mono text-[10px] uppercase tracking-wider text-brass font-bold mb-1">
+                                <span>${p.plate}</span>
+                                <span>${p.location} • ${p.year}</span>
+                            </div>
+                            <h3 class="font-display text-2xl font-bold text-oxblood-deep leading-tight">${p.title}</h3>
+                        </div>
+                    </button>
+                `).join('');
+                gridEl.querySelectorAll('button').forEach(b => b.addEventListener('click', () => openLightbox(Number(b.dataset.pidx))));
+            }
+
+            function updateLightbox() {
+                const p = visible[activeIdx];
+                if (!p) return;
+                document.getElementById('lb-plate').textContent = `${p.plate} (${activeIdx + 1}/${visible.length})`;
+                document.getElementById('lb-year').textContent = p.year;
+                document.getElementById('lb-title').textContent = p.title;
+                document.getElementById('lb-location').textContent = p.location;
+                document.getElementById('lb-summary').textContent = p.summary;
+                document.getElementById('lb-cat').textContent = p.category;
+
+                if (p.beforeImage && p.afterImage) {
+                    lbSingle.classList.add('hidden');
+                    lbBAWrap.classList.remove('hidden');
+                    document.getElementById('lb-ba-before').src = p.beforeImage;
+                    document.getElementById('lb-ba-after').src = p.afterImage;
+                    setTimeout(() => lbCtrl.reset(), 30);
+                } else {
+                    lbBAWrap.classList.add('hidden');
+                    lbSingle.classList.remove('hidden');
+                    lbSingle.src = p.image;
+                    lbSingle.alt = p.title;
+                }
+            }
+
+            function openLightbox(idx) {
+                activeIdx = idx;
+                lb.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+                updateLightbox();
+            }
+            function closeLightbox() {
+                lb.classList.add('hidden');
+                document.body.style.overflow = '';
+            }
+
+            document.getElementById('lb-close').addEventListener('click', closeLightbox);
+            document.getElementById('lb-quote-link').addEventListener('click', closeLightbox);
+            document.getElementById('lb-prev').addEventListener('click', () => { activeIdx = (activeIdx - 1 + visible.length) % visible.length; updateLightbox(); });
+            document.getElementById('lb-next').addEventListener('click', () => { activeIdx = (activeIdx + 1) % visible.length; updateLightbox(); });
+            lb.addEventListener('click', (e) => { if (e.target === lb) closeLightbox(); });
+            document.addEventListener('keydown', (e) => {
+                if (lb.classList.contains('hidden')) return;
+                if (e.key === 'Escape') closeLightbox();
+                if (e.key === 'ArrowLeft') { activeIdx = (activeIdx - 1 + visible.length) % visible.length; updateLightbox(); }
+                if (e.key === 'ArrowRight') { activeIdx = (activeIdx + 1) % visible.length; updateLightbox(); }
+            });
+
+            renderFilters('All');
+            renderGrid('All');
+        }
+
+        // ==================== CRAFTSMANSHIP LEDGER ====================
+        function initCraftsmanshipLedger() {
+            const listEl = document.getElementById('ledger-list');
+            let openIdx = 0;
+
+            function render() {
+                listEl.innerHTML = SITE_DATA.services.map((s, i) => `
+                    <div class="py-6">
+                        <button type="button" data-lidx="${i}" class="w-full flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-left group">
+                            <div class="flex items-baseline gap-4">
+                                <span class="font-mono text-xs font-bold text-brass">${s.code}</span>
+                                <h3 class="font-display text-3xl sm:text-4xl font-bold text-oxblood-deep group-hover:text-brass transition">${s.name}</h3>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <span class="font-mono text-[11px] uppercase tracking-wider px-3 py-1 rounded-full bg-stonewarm text-oxblood-deep">${s.tag}</span>
+                                <span class="font-mono text-xl font-bold text-oxblood">${openIdx === i ? '−' : '+'}</span>
+                            </div>
+                        </button>
+                        <div class="${openIdx === i ? 'block' : 'hidden'} mt-5 pl-0 sm:pl-10 grid grid-cols-1 lg:grid-cols-12 gap-6">
+                            <p class="lg:col-span-5 text-sm text-mortar leading-relaxed">${s.summary}</p>
+                            <ul class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-3">
+                                ${s.specs.map(sp => `<li class="p-3.5 rounded-xl bg-stonewarm/60 border border-oxblood/15 text-xs text-oxblood-deep font-medium">${sp}</li>`).join('')}
+                            </ul>
+                        </div>
+                    </div>
+                `).join('');
+                listEl.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+                    const idx = Number(b.dataset.lidx);
+                    openIdx = openIdx === idx ? -1 : idx;
+                    render();
+                }));
+            }
+            render();
+        }
+
+        // ==================== REVIEWS & INTERACTIVE COVERAGE MAP ====================
+        function initReviewsAndMap() {
+            document.getElementById('reviews-grid').innerHTML = SITE_DATA.reviews.map(r => `
+                <article class="p-6 rounded-2xl bg-limestone border border-oxblood/15 shadow-sm flex flex-col justify-between gap-4">
+                    <div>
+                        <div class="flex items-center justify-between font-mono text-[10px] uppercase tracking-wider mb-3">
+                            <span class="text-brass font-bold">&#9733;&#9733;&#9733;&#9733;&#9733; ${r.source}</span>
+                            <span class="px-2 py-0.5 rounded bg-stonewarm text-oxblood-deep font-bold">${r.postcode}</span>
+                        </div>
+                        <p class="text-sm text-ink leading-relaxed">“${r.quote}”</p>
+                    </div>
+                    <div class="pt-3 border-t border-oxblood/10 flex items-center justify-between font-mono text-[11px]">
+                        <strong class="text-oxblood-deep">${r.author}</strong>
+                        <span class="text-mortar">${r.project}</span>
+                    </div>
+                </article>
+            `).join('');
+
+            const pinsG = document.getElementById('map-pins');
+            const infoPanel = document.getElementById('map-info-panel');
+
+            function selectPin(idx) {
+                const p = SITE_DATA.coveragePins[idx];
+                pinsG.innerHTML = SITE_DATA.coveragePins.map((pin, i) => `
+                    <g class="cursor-pointer" data-pin="${i}">
+                        ${(pin.hq || i === idx) ? `<circle cx="${pin.x}" cy="${pin.y}" r="12" fill="#C9974A" class="map-pin-pulse" />` : ''}
+                        <circle cx="${pin.x}" cy="${pin.y}" r="${pin.hq ? 8 : 6}" fill="${i === idx ? '#C9974A' : '#F5EFE6'}" stroke="#3F1018" stroke-width="2" />
+                        <text x="${pin.x}" y="${pin.y - 12}" text-anchor="middle" fill="${i === idx ? '#C9974A' : '#F5EFE6'}" font-family="Space Mono, monospace" font-size="10" font-weight="700">${pin.name}</text>
+                    </g>
+                `).join('');
+                pinsG.querySelectorAll('g').forEach(g => g.addEventListener('click', () => selectPin(Number(g.dataset.pin))));
+
+                infoPanel.innerHTML = `
+                    <div class="flex items-center justify-between font-mono text-[11px] uppercase tracking-wider text-brass font-bold">
+                        <span>POSTCODE // ${p.postcode}</span>
+                        <span>${p.distance}</span>
+                    </div>
+                    <h3 class="font-display text-3xl sm:text-4xl font-bold text-oxblood-deep">${p.name}</h3>
+                    <div class="inline-block px-3 py-1 rounded-full bg-stonewarm font-mono text-xs text-oxblood-deep font-bold">
+                        Site Survey Response: ${p.response}
+                    </div>
+                    <p class="text-sm text-mortar leading-relaxed pt-2 border-t border-oxblood/15">
+                        <strong class="text-oxblood-deep block mb-1">Recent Local Works:</strong>
+                        ${p.recent}
+                    </p>
+                    <a href="#sec-07" class="inline-flex items-center gap-2 font-mono text-xs font-bold uppercase tracking-wider text-oxblood hover:text-brass pt-2">
+                        Book Survey in ${p.postcode} &rarr;
+                    </a>
+                `;
+            }
+            selectPin(0);
+        }
+
+        // ==================== CONTACT FORM & COPY PHONE ====================
+        function initContactForm() {
+            document.getElementById('copy-phone-btn').addEventListener('click', () => {
+                const ta = document.createElement('textarea');
+                ta.value = SITE_DATA.business.phone;
+                document.body.appendChild(ta);
+                ta.select();
+                document.execCommand('copy');
+                document.body.removeChild(ta);
+                const toast = document.getElementById('copy-toast');
+                toast.classList.remove('hidden');
+                setTimeout(() => toast.classList.add('hidden'), 2000);
+            });
+
+            const form = document.getElementById('quote-form');
+            const status = document.getElementById('form-status');
+            const submit = document.getElementById('form-submit');
+
+            const showMsg = (type, text) => {
+                status.className = 'p-4 rounded-xl text-sm font-medium border';
+                if (type === 'success') status.classList.add('bg-emerald-50', 'text-emerald-900', 'border-emerald-300');
+                else if (type === 'demo') status.classList.add('bg-amber-50', 'text-amber-900', 'border-amber-300');
+                else status.classList.add('bg-red-50', 'text-red-900', 'border-red-300');
+                status.textContent = text;
+                status.classList.remove('hidden');
+            };
+
+            form.addEventListener('submit', async (e) => {
+                e.preventDefault();
+                const key = document.getElementById('web3forms-key').value.trim();
+                if (!key || key === 'YOUR_WEB3FORMS_ACCESS_KEY') {
+                    showMsg('demo', 'Preview Mode: Form validated! Replace YOUR_WEB3FORMS_ACCESS_KEY with your free key from web3forms.com to receive live emails.');
+                    form.reset();
+                    return;
+                }
+                submit.disabled = true;
+                submit.textContent = 'Sending...';
+                try {
+                    const res = await fetch('https://api.web3forms.com/submit', { method: 'POST', body: new FormData(form) });
+                    const data = await res.json();
+                    if (data.success) {
+                        showMsg('success', 'Thank you! Your quote request has been sent to MOMI Constructions. We will be in touch shortly.');
+                        form.reset();
+                    } else {
+                        showMsg('error', 'Submission failed. Please call +44 7588 621701 directly.');
+                    }
+                } catch {
+                    showMsg('error', 'Network error. Please call +44 7588 621701 or message us on WhatsApp.');
+                } finally {
+                    submit.disabled = false;
+                    submit.textContent = 'Send Quote Request';
+                }
+            });
+        }
+
+        // ==================== SCROLL REVEAL ====================
+        function initScrollReveal() {
+            const obs = new IntersectionObserver((entries) => {
+                entries.forEach(e => {
+                    if (e.isIntersecting) {
+                        e.target.classList.add('visible');
+                        obs.unobserve(e.target);
+                    }
+                });
+            }, { threshold: 0.08 });
+            document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+        }
+
+        window.addEventListener('DOMContentLoaded', loadCmsData);
+    </script>
+</body>
+</html>
